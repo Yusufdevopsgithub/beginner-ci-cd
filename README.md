@@ -966,3 +966,4 @@ Four Ace to Landing Your Dream Jobs
 10. [SCS-C01:AWS Certified Security - Specialty](https://www.exam-answer.com/amazon/scs-c01/question1)
 
 11. [MLS-C01:AWS Certified Machine Learning - Specialty](https://www.exam-answer.com/amazon/mls-c01/question1)
+# beginner-ci-cd
